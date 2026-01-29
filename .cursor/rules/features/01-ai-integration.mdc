@@ -1,0 +1,25 @@
+---
+description: AI integration requirements
+globs: ["**/*.py"]
+alwaysApply: true
+---
+
+# AI Integration
+
+## API Usage
+
+- Use Google's Gemini API for summarization via the `google.genai` package
+- **Important**: Use `google.genai` (not the deprecated `google.generativeai`)
+- Initialize client with: `genai.Client(api_key=api_key)`
+- Generate content with: `client.models.generate_content(model="gemini-2.0-flash", contents=prompt)`
+- **Model selection**: Use valid models like `gemini-2.0-flash`, `gemini-2.5-flash`, or `gemini-2.5-pro`
+- **Note**: The old `gemini-pro` model is no longer available - use newer models instead
+- Handle API authentication properly (use environment variables or config for API keys)
+- Implement proper error handling for API failures
+- Handle rate limiting and retries appropriately
+
+## Error Handling
+
+- Handle invalid output from Gemini gracefully, such as empty content
+- Provide clear error messages for API failures, such as authentication errors, rate limiting.
+- Handle empty or invalid responses from Gemini gracefully.

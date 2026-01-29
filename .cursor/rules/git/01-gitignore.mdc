@@ -1,0 +1,23 @@
+---
+description: Git configuration and version control best practices
+globs: [".gitignore", "**/.gitignore"]
+alwaysApply: true
+---
+
+# Git Configuration
+
+## .gitignore
+
+- Always include a `.gitignore` file in the project root
+- Ignore Python bytecode and cache files (`__pycache__/`, `*.py[cod]`)
+- Ignore virtual environments (`.venv/`, `venv/`)
+- Ignore environment variable files (`.env`, `.env.local`)
+- Ignore IDE-specific files (`.idea/`, `.vscode/`)
+- Ignore build artifacts (`dist/`, `build/`, `*.egg-info/`)
+- Ignore testing and type checking caches (`.pytest_cache/`, `.mypy_cache/`)
+
+## Version Control Best Practices
+
+- Commit `uv.lock` to version control for reproducible builds
+- Never commit API keys or secrets - use environment variables
+- Keep commits focused and atomic

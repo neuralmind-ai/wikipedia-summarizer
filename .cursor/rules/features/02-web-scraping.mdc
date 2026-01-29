@@ -1,0 +1,35 @@
+---
+description: Web scraping requirements for fetching content
+globs: ["**/*.py"]
+alwaysApply: true
+---
+
+# Web Scraping
+
+## HTTP Requests
+
+- Use `requests` library for fetching web content
+- **Always include User-Agent header** to avoid 403 Forbidden errors
+- Use a descriptive User-Agent string identifying your application
+- Set appropriate timeout for HTTP requests (e.g., 30 seconds)
+- Handle HTTP errors gracefully with `raise_for_status()`
+
+## HTML Parsing
+
+- Use `BeautifulSoup` for HTML parsing and content extraction
+- Target semantic containers (main content divs, article tags)
+- Remove non-essential elements: scripts, styles, navigation, ads
+- Extract text from meaningful elements (paragraphs, headings)
+- Clean and normalize extracted text (strip whitespace, join lines)
+
+## Content Preparation
+
+- Limit content size to avoid exceeding downstream API token limits
+- Preprocess text before sending to external services
+- Handle encoding issues appropriately
+
+## Validation & Error Handling
+
+- Validate URLs before making requests
+- Handle cases where content cannot be retrieved
+- Provide clear error messages for network failures or invalid pages

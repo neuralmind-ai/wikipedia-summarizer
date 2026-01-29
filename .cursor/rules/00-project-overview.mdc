@@ -1,0 +1,23 @@
+---
+description: Project overview and core principles
+globs: 
+alwaysApply: true
+---
+
+# Wikipedia Summarizer Project
+
+This is a Python command-line script that summarizes Wikipedia articles using Google's Gemini API.
+
+## Core Principles
+
+- **Simplicity**: Keep the code minimal and focused on the core functionality
+- **CLI-first**: The script accepts a Wikipedia URL as the first command-line argument
+- **Stdout output**: All results are printed to stdout for easy piping and redirection
+- **Minimal comments**: Only include comments when they add necessary context or explain non-obvious logic
+- **Modern tooling**: Use UV for package management and Ruff for code quality
+
+## Project Structure
+
+- Single script or minimal module structure
+- Dependencies managed via `pyproject.toml` and UV
+- Code quality enforced via Ruff configuration

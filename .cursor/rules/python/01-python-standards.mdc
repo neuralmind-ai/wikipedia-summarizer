@@ -1,0 +1,36 @@
+---
+description: Python coding standards and best practices
+globs: ["**/*.py"]
+alwaysApply: true
+---
+
+# Python Standards
+
+## Code Style
+
+- Follow PEP 8 conventions
+- Use type hints for function parameters and return types
+- Prefer f-strings for string formatting
+- Use descriptive variable names
+- Keep functions focused and single-purpose
+
+## Comments
+
+- **Minimal comments only**: Avoid obvious comments that just restate the code
+- Only comment when:
+  - Explaining *why* something is done (not *what*)
+  - Documenting non-obvious behavior or edge cases
+  - Providing context for complex logic
+- Use docstrings for public functions/modules only if they add value beyond type hints
+
+## Imports
+
+- Group imports: standard library, third-party, local
+- Use absolute imports
+- Keep imports at the top of the file
+
+## Error Handling
+
+- Use appropriate exception types
+- Provide clear error messages
+- Handle expected errors gracefully (e.g., network failures, invalid URLs)

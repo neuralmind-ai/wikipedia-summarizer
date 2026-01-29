@@ -1,0 +1,34 @@
+---
+description: UV package manager configuration and usage
+globs: ["pyproject.toml", "uv.lock", "**/requirements*.txt"]
+alwaysApply: true
+---
+
+# UV Package Management
+
+## Configuration
+
+- Use `pyproject.toml` for project configuration and dependencies
+- Include proper project metadata (name, version, description)
+- Specify Python version requirement
+- List all dependencies in `[project.dependencies]` section
+
+## Dependency Management
+
+- Use UV for all package management operations
+- Add dependencies with: `uv add <package>`
+- Remove dependencies with: `uv remove <package>`
+- Sync dependencies with: `uv sync`
+- Lock file (`uv.lock`) should be committed to version control
+
+## Development Workflow
+
+- Install project: `uv sync`
+- Run scripts: `uv run <script>`
+- Add dev dependencies: `uv add --dev <package>`
+
+## Best Practices
+
+- Pin dependency versions for reproducibility
+- Keep dependencies minimal - only include what's necessary
+- Use specific version constraints (e.g., `>=1.0.0,<2.0.0`)

@@ -1,0 +1,34 @@
+---
+description: Ruff code quality and linting rules
+globs: ["**/*.py", "ruff.toml", ".ruff.toml", "pyproject.toml"]
+alwaysApply: true
+---
+
+# Ruff Code Quality
+
+## Configuration
+
+- Configure Ruff in `pyproject.toml` under `[tool.ruff]` section
+- Enable appropriate rule sets (E, F, I, N, W, etc.)
+- Set line length to 88 or 100 characters (Black-compatible)
+- Configure import sorting with `ruff check --select I`
+
+## Code Quality Standards
+
+- All code must pass `ruff check` with no errors
+- Format code with `ruff format`
+- Fix auto-fixable issues with `ruff check --fix`
+- Run both check and format before committing
+
+## Recommended Rules
+
+- Enable all error codes (E, F)
+- Enable import sorting (I)
+- Enable naming conventions (N)
+- Enable warnings (W)
+- Consider enabling additional rule sets as needed
+
+## Pre-commit Integration
+
+- Run `ruff check` and `ruff format` as part of development workflow
+- Ensure code passes linting before pushing changes

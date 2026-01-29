@@ -1,0 +1,27 @@
+---
+description: User interface preferences
+globs: ["**/*.py"]
+alwaysApply: true
+---
+
+# User Interface Preferences
+
+## Argument Handling
+
+- Accept input via command-line arguments (`sys.argv`)
+- Validate that required arguments are provided
+- Validate input format before processing
+- Exit with appropriate error codes on failure (non-zero for errors)
+
+## Output
+
+- **Results go to stdout**: Use `print()` for main output
+- **Errors go to stderr**: Use `print(..., file=sys.stderr)` for errors
+- Prefer plain text output for easy piping and redirection
+- No extra formatting unless necessary
+
+## Execution
+
+- Script should be executable directly
+- Include shebang: `#!/usr/bin/env python3`
+- Handle keyboard interrupts gracefully (Ctrl+C)

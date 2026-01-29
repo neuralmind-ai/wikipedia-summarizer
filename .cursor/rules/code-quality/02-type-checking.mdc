@@ -1,0 +1,20 @@
+---
+description: Type checking configuration with Pyright/Pylance
+globs: ["**/*.py", "pyproject.toml"]
+alwaysApply: true
+---
+
+# Type Checking Configuration
+
+## Pyright/Pylance Setup
+
+- Configure Pyright in `pyproject.toml` under `[tool.pyright]` section
+- Use overrides to handle modules without type stubs
+- Configure missing import reporting for third-party packages
+
+## Best Practices
+
+- Only disable type checking for specific modules that are known to work at runtime
+- Keep type checking enabled for all other code
+- Document why type checking is disabled for specific modules
+- Prefer using packages with type stubs when available
